@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="none" name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test name="Default test" verbose="2">
+    <classes>
+      <class name="automation.AddToCart"/>
+      <class name="automation.SecurityBanURL"/>
+      <class name="automation.BrokenLink"/>
+      <class name="automation.Scroll"/>
+      <class name="automation.E2E"/>
+      <class name="automation.locators"/>
+      <class name="automation.Project2"/>
+      <class name="automation.Sel1project"/>
+      <class name="automation.Project1"/>
+      <class name="automation.SellOBJecft"/>
+      <class name="automation.Stream2"/>
+      <class name="automation.PracticeSessiom"/>
+      <class name="automation.ActionClass"/>
+      <class name="automation.Frames"/>
+      <class name="automation.Duplicate_charcter"/>
+      <class name="automation.Streams1"/>
+      <class name="automation.Action_ParentChildwindowswitch"/>
+      <class name="automation.Locators2"/>
+      <class name="automation.CalenderClass"/>
+    </classes>
+  </test> <!-- Default test -->
+</suite> <!-- Failed suite [Default suite] -->
